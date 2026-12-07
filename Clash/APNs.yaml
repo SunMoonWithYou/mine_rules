@@ -3,10 +3,3 @@
 payload:
   # Apple Push Notification Service
   - DOMAIN-SUFFIX,push.apple.com
-
-  # APNs IPv4
-  - IP-CIDR,17.249.0.0/16
-  - IP-CIDR,17.252.0.0/16
-  - IP-CIDR,17.57.144.0/22
-  - IP-CIDR,17.188.128.0/18
-  - IP-CIDR,17.188.20.0/23
