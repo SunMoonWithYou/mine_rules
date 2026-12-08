@@ -1,5 +1,0 @@
-# NAME: Apple 推送通知服务 (APNs) 专用规则集
-# UPDATED: 2026年12月6日
-payload:
-  # Apple Push Notification Service
-  - DOMAIN-SUFFIX,push.apple.com
