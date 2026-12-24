@@ -1,5 +1,6 @@
 # NAME: Emby 代理规则
-# UPDATED: 2026年12月9日
+# UPDATED: 2026年12月24日
 payload:
   - DOMAIN-SUFFIX,mobaiemby.site
   - DOMAIN-SUFFIX,origamiart.fun
+  - DOMAIN-SUFFIX,yuchu.tv
